@@ -219,7 +219,9 @@ After the same `curl`, Kali’s listener stayed idle — no second line, no peer
 listening on [any] 1389 ...
 ```
 
-Before mitigation, `nc` printed `connect to ... from ... 172.17.0.2`. Here it never leaves `listening`. Solr did not place the LDAP call, so nothing returned to port 1389. HTTP can still be **200** (the receipt). The shop answers at the counter; the guestbook no longer dials.
+The **JSON / HTTP 200 is the same kind of receipt** as before the flag (and as a clean `/solr/admin/cores` call). That body is the **legitimate admin API**, not “the log” and not Log4Shell exfil. The `${jndi:...}` string was a **hidden note inside that normal-looking request**.
+
+**`nc` is what proves the hidden part failed.** Before mitigation it printed `connect ... from 172.17.0.2`. After the flag it never leaves `listening`, so Solr did not place the LDAP call and nothing came back on 1389. The shop still answers at the counter; the guestbook no longer dials.
 
 ---
 
@@ -233,4 +235,4 @@ Before mitigation, `nc` printed `connect to ... from ... 172.17.0.2`. Here it ne
 ## Author
 
 **Eric Lee** · cybersecurity student  
-University of Arkansas-Pulaski Technical College 26'
+University of Arkansas-Pulaski Technical College
