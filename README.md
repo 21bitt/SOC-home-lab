@@ -234,5 +234,5 @@ The **JSON / HTTP 200 is the same kind of receipt** as before the flag (and as a
 
 ## Author
 
-**Eric Lee** · cybersecurity student  
-University of Arkansas-Pulaski Technical College
+**Eric Lee** · cybersecurity student / AECC Intern
+University of Arkansas-Pulaski Technical College - 26'
