@@ -171,7 +171,7 @@ OWASP name for the same idea: **vulnerable and outdated components** (A06:2021).
 
 ## Skills
 
-- Custom Kali image, named containers, default `bridge` vs `h1-sandbox`
+- Custom linux images (Ubuntu, Kali), named containers, established isolated networks between different containers. (default `bridge` vs `h1-sandbox`)
 - Callback evidence vs a healthy HTTP 200
 - Log4Shell as a **transitive** Log4j CVE, not a direct Solr bug and not proven RCE
 
