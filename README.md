@@ -227,7 +227,7 @@ The JSON / HTTP 200 is the same kind of response as before the flag, and as a cl
 
 ## Skills
 
-- Custom Kali image, named containers, default `bridge` vs `h1-sandbox`
+- Custom Kali image, dockerfile tuning, custom container creation, network segmentation (default `bridge` vs `h1-sandbox`)
 - Callback evidence vs a healthy HTTP 200
 - Log4Shell as a **transitive** Log4j CVE, not a direct Solr bug and not proven RCE
 - Mitigation with `LOG4J_FORMAT_MSG_NO_LOOKUPS` vs waiting for a library upgrade
